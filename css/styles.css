@@ -1,0 +1,106 @@
+/* ===== Lesson 4.3.2 — page body ===== */
+body {
+    background-color: black;
+    color: gray;
+    /* Lesson 7 — apply the online font to the whole page */
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* ===== Lesson 4.3.3 — center the semantic containers ===== */
+header,
+main,
+nav,
+footer {
+    text-align: center;
+}
+
+/* ===== Lesson 7 — fancy font, main heading only ===== */
+h1 {
+    font-family: "Pacifico", cursive;
+    color: white;
+    font-size: 3em;
+}
+
+/* ===== Lesson 4.4.4 — navigation links ===== */
+nav a {
+    /* links within the "nav" container */
+    padding: 15px;
+    padding-bottom: 4px;
+    font-size: 1.8em;
+    text-decoration: none;  /* removes underline */
+    color: white;           /* by default, links are blue */
+}
+
+/* :hover pseudo-class — applies only when hovering */
+nav a:hover {
+    border-bottom: 2px orange solid;
+    font-size: 2em;
+    transition: .9s;        /* transition effect */
+}
+
+/* "It's Your Turn" #3 — current page stands out */
+nav a.active {
+    border-bottom: 2px orange solid;
+    color: orange;
+}
+
+/* ===== Lesson 4.4.5 — image and blurb side by side ===== */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== Lesson 5.5 / 5.6 — center and space the table ===== */
+table {
+    margin: 0px auto;
+}
+
+td {
+    padding-right: 10px;
+    padding: 10px;
+    font-size: 1.3em;
+}
+
+/* Lesson 5.7 — target <strong> inside <td> (the header cells) */
+td strong {
+    color: orange;
+}
+
+/* Lesson 5.7 — style rows by id and class */
+#table-header {
+    background-color: #351a00;
+}
+
+.table-row {
+    background-color: #753900;
+}
+
+/* ===== Lesson 5.8 — center the interests list ===== */
+ul {
+    width: 500px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+/* ===== Lesson 5.9 — color the hobby nouns ===== */
+.hobby {
+    color: yellow;
+}
+
+/* ===== "It's Your Turn" #2 — smaller, differently-colored footer ===== */
+footer {
+    font-size: 0.85em;
+    color: #9db4c0;
+}
+
+.footer-logo {
+    width: 120px;
+    margin-bottom: 8px;
+}
+figure img {
+    width: 320px;
+}
